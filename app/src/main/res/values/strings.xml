@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Wedding Planner</string>
+    
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="mobile">Mobile Number</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="email_or_mobile">Email or Mobile</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Sign up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    
+    <!-- Navigation -->
+    <string name="nav_checklist">Checklist</string>
+    <string name="nav_venues">Venues</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_guests">Guests</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Checklist -->
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="task_title">Task Title</string>
+    <string name="task_description">Description</string>
+    <string name="due_date">Due Date</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="delete_task">Delete Task</string>
+    <string name="save_task">Save Task</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    
+    <!-- Venues -->
+    <string name="venue_details">Venue Details</string>
+    <string name="price_range">Price Range</string>
+    <string name="capacity">Capacity</string>
+    <string name="location">Location</string>
+    <string name="rating">Rating</string>
+    <string name="filter_venues">Filter Venues</string>
+    <string name="min_price">Min Price</string>
+    <string name="max_price">Max Price</string>
+    <string name="apply_filter">Apply Filter</string>
+    <string name="clear_filter">Clear Filter</string>
+    
+    <!-- Budget -->
+    <string name="total_budget">Total Budget</string>
+    <string name="venue_cost">Venue</string>
+    <string name="catering_cost">Catering</string>
+    <string name="photography_cost">Photography</string>
+    <string name="decoration_cost">Decoration</string>
+    <string name="music_cost">Music</string>
+    <string name="other_cost">Other</string>
+    
+    <!-- Guests -->
+    <string name="guest_name">Guest Name</string>
+    <string name="guest_email">Guest Email</string>
+    <string name="rsvp_status">RSVP Status</string>
+    <string name="rsvp_yes">Yes</string>
+    <string name="rsvp_no">No</string>
+    <string name="rsvp_maybe">Maybe</string>
+    <string name="add_guest">Add Guest</string>
+    <string name="total_guests">Total Guests</string>
+    <string name="confirmed_guests">Confirmed</string>
+    
+    <!-- Messages -->
+    <string name="login_success">Login successful!</string>
+    <string name="login_failed">Invalid credentials</string>
+    <string name="signup_success">Account created successfully!</string>
+    <string name="signup_failed">Failed to create account</string>
+    <string name="task_added">Task added successfully</string>
+    <string name="task_updated">Task updated successfully</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="no_tasks">No tasks found. Add your first wedding task!</string>
+    <string name="no_venues">No venues found</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <string name="search">Search</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sort</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Wedding specific -->
+    <string name="welcome_message">Plan your perfect wedding!</string>
+    <string name="wedding_date">Wedding Date</string>
+    <string name="bride_name">Bride Name</string>
+    <string name="groom_name">Groom Name</string>
+    <string name="wedding_venue">Wedding Venue</string>
+    <string name="dream_wedding">Your Dream Wedding Awaits</string>
+    
+    <!-- Vendors -->
+    <string name="nav_vendors">Vendors</string>
+    <string name="add_vendor">Add Vendor</string>
+    <string name="vendor_name">Vendor Name</string>
+    <string name="vendor_category">Category</string>
+    <string name="vendor_price">Price</string>
+    <string name="vendor_email">Email</string>
+    <string name="vendor_phone">Phone</string>
+    <string name="vendor_rating">Rating</string>
+    <string name="vendor_specialties">Specialties</string>
+    <string name="vendor_status">Status</string>
+    <string name="contact_vendor">Contact</string>
+    <string name="book_vendor">Book</string>
+    <string name="call_vendor">Call</string>
+    <string name="email_vendor">Email</string>
+    <string name="no_vendors">No vendors found</string>
+    
+    <!-- Timeline -->
+    <string name="nav_timeline">Timeline</string>
+    <string name="add_event">Add Event</string>
+    <string name="event_title">Event Title</string>
+    <string name="event_time">Time</string>
+    <string name="event_location">Location</string>
+    <string name="event_description">Description</string>
+    <string name="no_events">No events scheduled</string>
+    
+    <!-- Splash Screen -->
+    <string name="app_tagline">Plan • Organize • Celebrate</string>
+    <string name="loading">Loading your wedding journey...</string>
+    <string name="version_info">Version 1.0</string>
+</resources>

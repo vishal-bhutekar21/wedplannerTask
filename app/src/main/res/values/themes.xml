@@ -1,0 +1,123 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Modern Wedding Planner App Theme - Full Screen -->
+    <style name="Base.Theme.WeddingPlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary_light</item>
+        <item name="colorPrimaryVariant">@color/primary_variant_light</item>
+        <item name="colorOnPrimary">@color/text_on_primary_light</item>
+        
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/secondary_light</item>
+        <item name="colorSecondaryVariant">@color/accent_light</item>
+        <item name="colorOnSecondary">@color/text_on_surface_light</item>
+        
+        <!-- Background colors -->
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/text_on_surface_light</item>
+        <item name="colorSurfaceVariant">@color/elevated_surface_light</item>
+        
+        <!-- System Bars Configuration -->
+        <item name="android:statusBarColor">@color/primary_light</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:fitsSystemWindows">true</item>
+        
+        <!-- Error color -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+    </style>
+
+    <style name="Theme.WeddingPlanner" parent="Base.Theme.WeddingPlanner" />
+    
+    <!-- Modern Button Styles -->
+    <style name="WeddingButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/primary_light</item>
+        <item name="android:textColor">@color/text_on_primary_light</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:elevation">2dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <style name="WeddingButtonOutlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary_light</item>
+        <item name="android:textColor">@color/primary_light</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <!-- Modern Text Input Styles -->
+    <style name="WeddingTextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary_light</item>
+        <item name="hintTextColor">@color/text_hint_light</item>
+        <item name="android:textColorHint">@color/text_hint_light</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+    
+    <!-- Modern Card Styles -->
+    <style name="WeddingCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/card_background_light</item>
+        <item name="cardElevation">3dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    
+    <!-- Modern Text Styles -->
+    <style name="WeddingTitleText">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <style name="WeddingSubtitleText">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_secondary_light</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <style name="WeddingBodyText">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <!-- Modern Toolbar Style -->
+    <style name="WeddingToolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface_light</item>
+        <item name="titleTextColor">@color/text_primary_light</item>
+        <item name="android:elevation">0dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+    
+    <!-- Modern Bottom Navigation Style -->
+    <style name="WeddingBottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/surface_light</item>
+        <item name="itemIconTint">@color/primary_light</item>
+        <item name="itemTextColor">@color/primary_light</item>
+        <item name="android:elevation">8dp</item>
+        <item name="elevation">8dp</item>
+        <item name="itemRippleColor">@color/primary_light</item>
+    </style>
+    
+    <!-- Modern Splash Screen Theme -->
+    <style name="SplashTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background_modern</item>
+        <item name="android:statusBarColor">@color/primary_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
